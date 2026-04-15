@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=3b83ef96387f14655fc854ddc3c6bd57"
 PV = "1.0.35"
 PR = "r0"
 
-SRCREV_devicesettings = "552cb7931e8bcb9cc9e20cc8a736001eaaddd41e"
+SRCREV_devicesettings = "d741ec3b3027f28cfbee267c4efb20750193cb31"
 SRC_URI = "${CMF_GITHUB_ROOT}/devicesettings;${CMF_GITHUB_SRC_URI_SUFFIX};name=devicesettings"
 
 # devicesettings is not a 'generic' component, as some of its source
@@ -98,7 +98,7 @@ do_compile() {
     oe_runmake -B -C ${S}/ds
 #To Build Test Samples under "sample/"
     export LDFLAGS="$LDFLAGS -L${S}/ds -lds -L${S}/rpc/cli -ldshalcli"
-    oe_runmake -B -C ${S}/sample
+#    oe_runmake -B -C ${S}/sample
 }
 
 do_install() {
@@ -141,7 +141,7 @@ CFLAGS += "${@bb.utils.contains('DISTRO_FEATURES', 'enable_headphone_support', '
 do_install:append() {
     if ${@bb.utils.contains('DISTRO_FEATURES' , 'RDKE_PLATFORM_TV', 'true', 'false', d)}; then
         install -d ${D}${bindir}
-        install -m 0755 ${S}/sample/hdmiIn ${D}${bindir}
+ #       install -m 0755 ${S}/sample/hdmiIn ${D}${bindir}
     fi
 
 }
