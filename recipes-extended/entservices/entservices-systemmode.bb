@@ -13,7 +13,7 @@ SRC_URI = "${CMF_GITHUB_ROOT}/entservices-systemmode;${CMF_GITHUB_SRC_URI_SUFFIX
           "
 
 # Release version - 1.2.3
-SRCREV = "017e157b8b09dd4a1234ad18ee957790bb4da6d3"
+SRCREV = "85996ff20e9625b12dedd1e74c56c384579b45fe"
 
 PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
 
