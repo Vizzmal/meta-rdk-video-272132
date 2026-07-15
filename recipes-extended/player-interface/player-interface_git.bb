@@ -7,9 +7,9 @@ PV = "0.2.0"
 PR = "r0"
 
 SRCREV_FORMAT = "player-interface"
-SRCREV_player-interface ?= "6e1263153a0231cb559e0e15ec75fbbe03d2ac70"
+SRCREV_player-interface ?= "44d53605e40eda2e2324d2c472bb9fd1e1dbcb17"
 # Support to build from a different branch by overriding both PLAYERINTERFACE_BRANCH and SRCREV to specific branch and revision.
-PLAYERINTERFACE_BRANCH ?= "main"
+PLAYERINTERFACE_BRANCH ?= "feature/RDKEMW-19159"
 
 inherit pkgconfig
 inherit cmake
