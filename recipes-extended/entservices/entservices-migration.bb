@@ -8,7 +8,7 @@ PR = "r0"
 S = "${WORKDIR}/git"
 inherit cmake pkgconfig
 
-SRCREV = "2dabe48e2f002ff6b1611b4b46d179398a290123"
+SRCREV = "a10e6174fb7fcf6b761d543c7ed8fece5a8aeedc"
 SRC_URI = "${CMF_GITHUB_ROOT}/entservices-migration;${CMF_GITHUB_SRC_URI_SUFFIX} \
            file://rdkservices.ini \
            "
