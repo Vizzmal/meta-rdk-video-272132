@@ -35,6 +35,12 @@ CXXFLAGS += " -Wall -Werror "
 CXXFLAGS:remove_morty = " -Wall -Werror "
 SELECTED_OPTIMIZATION:append = " -Wno-deprecated-declarations"
 
+CFLAGS:append = " -g"
+CXXFLAGS:append = " -g"
+
+INHIBIT_PACKAGE_STRIP = "1"
+INHIBIT_SYSROOT_STRIP = "1"
+
 PACKAGECONFIG ?= " breakpadsupport \
     telemetrysupport \
 "
