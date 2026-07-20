@@ -12,7 +12,7 @@ SRC_URI = "${CMF_GITHUB_ROOT}/entservices-displaysettings;${CMF_GITHUB_SRC_URI_S
            file://rdkservices.ini \
           "
 # Release version - 1.6.0
-SRCREV = "f1cc0b6f097c15076692d273f47dbf039a420fe6"
+SRCREV = "76eb63612db96778ebe2a70060d0a9315e5f3860"
 
 PACKAGE_ARCH = "${MIDDLEWARE_ARCH}"
 
